@@ -1,0 +1,15 @@
+# Файловые базы 1С и служебные файлы
+*.1CD
+*.1CL
+*.cfl
+1Cv8Log/
+1Cv8FTxt/
+1Cv8JobScheduler/
+
+# Редакторы и временные файлы
+.vscode/
+.idea/
+~$*.docx
+*.log
+Thumbs.db
+.DS_Store

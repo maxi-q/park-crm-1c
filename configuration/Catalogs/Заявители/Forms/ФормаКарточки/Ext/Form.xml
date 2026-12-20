@@ -1,0 +1,288 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="КнопкаПовторное" id="100">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Повторное</CommandName>
+				<ExtendedTooltip name="КнопкаПовторноеРасширеннаяПодсказка" id="232"/>
+			</Button>
+			<Button name="КнопкаОбновитьКарточку" id="101">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОбновитьКарточку</CommandName>
+				<ExtendedTooltip name="КнопкаОбновитьКарточкуРасширеннаяПодсказка" id="233"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Наименование" id="2">
+			<DataPath>Объект.Description</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Имя или ФИО</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="234"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="235"/>
+		</InputField>
+		<UsualGroup name="Строка1" id="51">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Строка1РасширеннаяПодсказка" id="236"/>
+			<ChildItems>
+				<InputField name="Телефон" id="3">
+					<DataPath>Объект.Телефон</DataPath>
+					<ContextMenu name="ТелефонКонтекстноеМеню" id="237"/>
+					<ExtendedTooltip name="ТелефонРасширеннаяПодсказка" id="238"/>
+				</InputField>
+				<InputField name="ЭлектроннаяПочта" id="4">
+					<DataPath>Объект.ЭлектроннаяПочта</DataPath>
+					<ContextMenu name="ЭлектроннаяПочтаКонтекстноеМеню" id="239"/>
+					<ExtendedTooltip name="ЭлектроннаяПочтаРасширеннаяПодсказка" id="240"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="БлокИстория" id="80">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Все обращения</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<ExtendedTooltip name="БлокИсторияРасширеннаяПодсказка" id="241"/>
+			<ChildItems>
+				<Table name="История" id="200">
+					<Representation>List</Representation>
+					<CommandBarLocation>None</CommandBarLocation>
+					<ReadOnly>true</ReadOnly>
+					<Height>4</Height>
+					<VerticalStretch>false</VerticalStretch>
+					<DataPath>История</DataPath>
+					<AutoRefresh>false</AutoRefresh>
+					<AutoRefreshPeriod>60</AutoRefreshPeriod>
+					<Period>
+						<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+						<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+						<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+					</Period>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<RestoreCurrentRow>false</RestoreCurrentRow>
+					<TopLevelParent xsi:nil="true"/>
+					<ShowRoot>true</ShowRoot>
+					<AllowRootChoice>false</AllowRootChoice>
+					<UpdateOnDataChange>Auto</UpdateOnDataChange>
+					<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+					<ContextMenu name="ИсторияКонтекстноеМеню" id="242"/>
+					<AutoCommandBar name="ПанельИстория" id="201"/>
+					<ExtendedTooltip name="ИсторияРасширеннаяПодсказка" id="243"/>
+					<SearchStringAddition name="ИсторияСтрокаПоиска" id="244">
+						<AdditionSource>
+							<Item>История</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ИсторияСтрокаПоискаКонтекстноеМеню" id="245"/>
+						<ExtendedTooltip name="ИсторияСтрокаПоискаРасширеннаяПодсказка" id="246"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="ИсторияСостояниеПросмотра" id="247">
+						<AdditionSource>
+							<Item>История</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ИсторияСостояниеПросмотраКонтекстноеМеню" id="248"/>
+						<ExtendedTooltip name="ИсторияСостояниеПросмотраРасширеннаяПодсказка" id="249"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="ИсторияУправлениеПоиском" id="250">
+						<AdditionSource>
+							<Item>История</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="ИсторияУправлениеПоискомКонтекстноеМеню" id="251"/>
+						<ExtendedTooltip name="ИсторияУправлениеПоискомРасширеннаяПодсказка" id="252"/>
+					</SearchControlAddition>
+					<ChildItems>
+						<InputField name="ИсторияНомер" id="202">
+							<DataPath>История.Number</DataPath>
+							<Width>10</Width>
+							<ContextMenu name="ИсторияНомерКонтекстноеМеню" id="253"/>
+							<ExtendedTooltip name="ИсторияНомерРасширеннаяПодсказка" id="254"/>
+						</InputField>
+						<InputField name="ИсторияДата" id="203">
+							<DataPath>История.Date</DataPath>
+							<Width>17</Width>
+							<ContextMenu name="ИсторияДатаКонтекстноеМеню" id="255"/>
+							<ExtendedTooltip name="ИсторияДатаРасширеннаяПодсказка" id="256"/>
+						</InputField>
+						<InputField name="ИсторияСтатус" id="204">
+							<DataPath>История.Статус</DataPath>
+							<Width>15</Width>
+							<ContextMenu name="ИсторияСтатусКонтекстноеМеню" id="257"/>
+							<ExtendedTooltip name="ИсторияСтатусРасширеннаяПодсказка" id="258"/>
+						</InputField>
+						<InputField name="ИсторияУчасток" id="205">
+							<DataPath>История.Участок</DataPath>
+							<Width>21</Width>
+							<ContextMenu name="ИсторияУчастокКонтекстноеМеню" id="259"/>
+							<ExtendedTooltip name="ИсторияУчастокРасширеннаяПодсказка" id="260"/>
+						</InputField>
+						<InputField name="ИсторияОписание" id="206">
+							<DataPath>История.Описание</DataPath>
+							<Width>45</Width>
+							<ContextMenu name="ИсторияОписаниеКонтекстноеМеню" id="261"/>
+							<ExtendedTooltip name="ИсторияОписаниеРасширеннаяПодсказка" id="262"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="БлокКонтакты" id="81">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>История общения</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<ExtendedTooltip name="БлокКонтактыРасширеннаяПодсказка" id="263"/>
+			<ChildItems>
+				<Table name="Контакты" id="225">
+					<Representation>List</Representation>
+					<CommandBarLocation>None</CommandBarLocation>
+					<ReadOnly>true</ReadOnly>
+					<Height>4</Height>
+					<VerticalStretch>false</VerticalStretch>
+					<DataPath>Контакты</DataPath>
+					<AutoRefresh>false</AutoRefresh>
+					<AutoRefreshPeriod>60</AutoRefreshPeriod>
+					<Period>
+						<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+						<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+						<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+					</Period>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<RestoreCurrentRow>false</RestoreCurrentRow>
+					<TopLevelParent xsi:nil="true"/>
+					<ShowRoot>true</ShowRoot>
+					<AllowRootChoice>false</AllowRootChoice>
+					<UpdateOnDataChange>Auto</UpdateOnDataChange>
+					<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+					<ContextMenu name="КонтактыКонтекстноеМеню" id="264"/>
+					<AutoCommandBar name="ПанельКонтакты" id="226"/>
+					<ExtendedTooltip name="КонтактыРасширеннаяПодсказка" id="265"/>
+					<SearchStringAddition name="КонтактыСтрокаПоиска" id="266">
+						<AdditionSource>
+							<Item>Контакты</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="КонтактыСтрокаПоискаКонтекстноеМеню" id="267"/>
+						<ExtendedTooltip name="КонтактыСтрокаПоискаРасширеннаяПодсказка" id="268"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="КонтактыСостояниеПросмотра" id="269">
+						<AdditionSource>
+							<Item>Контакты</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="КонтактыСостояниеПросмотраКонтекстноеМеню" id="270"/>
+						<ExtendedTooltip name="КонтактыСостояниеПросмотраРасширеннаяПодсказка" id="271"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="КонтактыУправлениеПоиском" id="272">
+						<AdditionSource>
+							<Item>Контакты</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="КонтактыУправлениеПоискомКонтекстноеМеню" id="273"/>
+						<ExtendedTooltip name="КонтактыУправлениеПоискомРасширеннаяПодсказка" id="274"/>
+					</SearchControlAddition>
+					<ChildItems>
+						<InputField name="КонтактыДата" id="227">
+							<DataPath>Контакты.Date</DataPath>
+							<Width>18</Width>
+							<ContextMenu name="КонтактыДатаКонтекстноеМеню" id="275"/>
+							<ExtendedTooltip name="КонтактыДатаРасширеннаяПодсказка" id="276"/>
+						</InputField>
+						<InputField name="КонтактыВидКонтакта" id="228">
+							<DataPath>Контакты.ВидКонтакта</DataPath>
+							<Width>22</Width>
+							<ContextMenu name="КонтактыВидКонтактаКонтекстноеМеню" id="277"/>
+							<ExtendedTooltip name="КонтактыВидКонтактаРасширеннаяПодсказка" id="278"/>
+						</InputField>
+						<InputField name="КонтактыКанал" id="229">
+							<DataPath>Контакты.Канал</DataPath>
+							<Width>17</Width>
+							<ContextMenu name="КонтактыКаналКонтекстноеМеню" id="279"/>
+							<ExtendedTooltip name="КонтактыКаналРасширеннаяПодсказка" id="280"/>
+						</InputField>
+						<InputField name="КонтактыСотрудник" id="230">
+							<DataPath>Контакты.Сотрудник</DataPath>
+							<Width>24</Width>
+							<ContextMenu name="КонтактыСотрудникКонтекстноеМеню" id="281"/>
+							<ExtendedTooltip name="КонтактыСотрудникРасширеннаяПодсказка" id="282"/>
+						</InputField>
+						<InputField name="КонтактыСодержание" id="231">
+							<DataPath>Контакты.Содержание</DataPath>
+							<Width>40</Width>
+							<ContextMenu name="КонтактыСодержаниеКонтекстноеМеню" id="283"/>
+							<ExtendedTooltip name="КонтактыСодержаниеРасширеннаяПодсказка" id="284"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.Заявители</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="История" id="20">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>Document.Обращение</MainTable>
+				<ListSettings/>
+			</Settings>
+		</Attribute>
+		<Attribute name="Контакты" id="21">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>Document.Взаимодействие</MainTable>
+				<ListSettings/>
+			</Settings>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Повторное" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Новое обращение</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Повторное</Action>
+		</Command>
+		<Command name="ОбновитьКарточку" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ОбновитьКарточку</Action>
+		</Command>
+	</Commands>
+</Form>

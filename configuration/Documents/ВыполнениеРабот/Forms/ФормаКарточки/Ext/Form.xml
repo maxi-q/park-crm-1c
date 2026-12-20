@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="КнопкаПровестиРезультат" id="100">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ПровестиРезультат</CommandName>
+				<ExtendedTooltip name="КнопкаПровестиРезультатРасширеннаяПодсказка" id="102"/>
+			</Button>
+			<Button name="КнопкаСнятьПроведение" id="101">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.СнятьПроведение</CommandName>
+				<ExtendedTooltip name="КнопкаСнятьПроведениеРасширеннаяПодсказка" id="103"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Строка0" id="50">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Строка0РасширеннаяПодсказка" id="104"/>
+			<ChildItems>
+				<InputField name="Номер" id="2">
+					<DataPath>Объект.Number</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="НомерКонтекстноеМеню" id="105"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="106"/>
+				</InputField>
+				<InputField name="Дата" id="3">
+					<DataPath>Объект.Date</DataPath>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="107"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="108"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Строка1" id="51">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Строка1РасширеннаяПодсказка" id="109"/>
+			<ChildItems>
+				<InputField name="Задание" id="4">
+					<DataPath>Объект.Задание</DataPath>
+					<ContextMenu name="ЗаданиеКонтекстноеМеню" id="110"/>
+					<ExtendedTooltip name="ЗаданиеРасширеннаяПодсказка" id="111"/>
+					<Events>
+						<Event name="OnChange">ЗаданиеИзменено</Event>
+					</Events>
+				</InputField>
+				<InputField name="Исполнитель" id="5">
+					<DataPath>Объект.Исполнитель</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ИсполнительКонтекстноеМеню" id="112"/>
+					<ExtendedTooltip name="ИсполнительРасширеннаяПодсказка" id="113"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Строка2" id="52">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Строка2РасширеннаяПодсказка" id="114"/>
+			<ChildItems>
+				<InputField name="Растение" id="6">
+					<DataPath>Объект.Растение</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="РастениеКонтекстноеМеню" id="115"/>
+					<ExtendedTooltip name="РастениеРасширеннаяПодсказка" id="116"/>
+				</InputField>
+				<InputField name="ВидРаботы" id="7">
+					<DataPath>Объект.ВидРаботы</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ВидРаботыКонтекстноеМеню" id="117"/>
+					<ExtendedTooltip name="ВидРаботыРасширеннаяПодсказка" id="118"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Строка3" id="53">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Строка3РасширеннаяПодсказка" id="119"/>
+			<ChildItems>
+				<InputField name="Факт" id="8">
+					<DataPath>Объект.Факт</DataPath>
+					<ContextMenu name="ФактКонтекстноеМеню" id="120"/>
+					<ExtendedTooltip name="ФактРасширеннаяПодсказка" id="121"/>
+				</InputField>
+				<InputField name="Единица" id="9">
+					<DataPath>Объект.Единица</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ЕдиницаКонтекстноеМеню" id="122"/>
+					<ExtendedTooltip name="ЕдиницаРасширеннаяПодсказка" id="123"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ВыполнениеРабот</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПровестиРезультат" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Провести и закрыть</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ПровестиРезультат</Action>
+		</Command>
+		<Command name="СнятьПроведение" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить проведение</v8:content>
+				</v8:item>
+			</Title>
+			<Action>СнятьПроведение</Action>
+		</Command>
+	</Commands>
+</Form>

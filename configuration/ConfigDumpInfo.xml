@@ -1,0 +1,234 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="AccumulationRegister.ОбъемыРабот" id="5026e128-ced2-5c47-a67d-54ab17aa6b88" configVersion="5fd133686af1fa4bba92ff9006a0318300000000">
+			<Metadata name="AccumulationRegister.ОбъемыРабот.Dimension.Единица" id="0608b08a-cd94-55c1-ae5c-79f45c36a84b"/>
+			<Metadata name="AccumulationRegister.ОбъемыРабот.Dimension.Участок" id="27ffd602-57f0-5757-87c4-b5c3c8040a40"/>
+			<Metadata name="AccumulationRegister.ОбъемыРабот.Resource.План" id="5f0562dd-4746-5562-8236-df08a6a55f2a"/>
+			<Metadata name="AccumulationRegister.ОбъемыРабот.Dimension.ВидРаботы" id="6190abcf-c4cd-5caf-b7a2-3951524d950e"/>
+			<Metadata name="AccumulationRegister.ОбъемыРабот.Resource.Факт" id="b848efa9-f669-5d50-bd3b-7fc8b39a2974"/>
+			<Metadata name="AccumulationRegister.ОбъемыРабот.Dimension.Задание" id="cdeb8ece-4ddd-55c5-96e6-f785b8620b20"/>
+		</Metadata>
+		<Metadata name="BusinessProcess.ОбработкаОбращения" id="8ae31269-a896-598d-b9e6-1bcdc0c908b6" configVersion="82cc6ccc2be3dd4489f8b97ab51fb1a600000000">
+			<Metadata name="BusinessProcess.ОбработкаОбращения.Attribute.Обращение" id="512087e1-454b-53c0-a263-1878ddaa6d1c"/>
+		</Metadata>
+		<Metadata name="BusinessProcess.ОбработкаОбращения.Flowchart" id="8ae31269-a896-598d-b9e6-1bcdc0c908b6.7" configVersion="f563375e090fc241835a9072369b727900000000"/>
+		<Metadata name="BusinessProcess.ОбработкаОбращения.ObjectModule" id="8ae31269-a896-598d-b9e6-1bcdc0c908b6.6" configVersion="8bb73581bb26c4408a5c2d08e27abc0800000000"/>
+		<Metadata name="Catalog.ВидыРастений" id="33ba6375-6a70-530d-958f-6736557d98cf" configVersion="df14c84ab628aa498bdc889dc808698000000000">
+			<Metadata name="Catalog.ВидыРастений.Attribute.ГруппаРастения" id="31755033-07cd-55e2-abce-013186c0f370"/>
+		</Metadata>
+		<Metadata name="Catalog.Заявители" id="a0e15fc7-c1de-5175-9282-da90efd9cbc5" configVersion="e9bf3f7a0e86ef4da7528002325c348a00000000">
+			<Metadata name="Catalog.Заявители.Attribute.ТелефонДляПоиска" id="616e2daf-cbdb-58fe-a0a0-76a0ee433760"/>
+			<Metadata name="Catalog.Заявители.Attribute.ЭлектроннаяПочта" id="b84ee250-6f69-5015-86fd-0770f82621b2"/>
+			<Metadata name="Catalog.Заявители.Attribute.Телефон" id="dcd8b6ea-8e03-5758-a194-df81d3e8afc4"/>
+		</Metadata>
+		<Metadata name="Catalog.Заявители.Form.ФормаКарточки" id="cfb71e75-ae23-5c9d-b219-c813bc955525" configVersion="703688f59ba31c498b3d3988804981be00000000"/>
+		<Metadata name="Catalog.Заявители.Form.ФормаКарточки.Form" id="cfb71e75-ae23-5c9d-b219-c813bc955525.0" configVersion="c116e9882f9f004d91205a4f6d0c572700000000"/>
+		<Metadata name="Catalog.Заявители.Form.ФормаСписка" id="8e23acd4-35ac-5c6e-ab49-29bbd5152dc7" configVersion="680b6e31f1487a4d8c458dc3f11001a500000000"/>
+		<Metadata name="Catalog.Заявители.Form.ФормаСписка.Form" id="8e23acd4-35ac-5c6e-ab49-29bbd5152dc7.0" configVersion="67b85f4222d890408d2031bf9e58ad5900000000"/>
+		<Metadata name="Catalog.Заявители.ObjectModule" id="a0e15fc7-c1de-5175-9282-da90efd9cbc5.0" configVersion="c2169245434a5049a93acb5510dca9c900000000"/>
+		<Metadata name="Catalog.Насаждения" id="15175398-8c67-59fd-8eec-862a54077d78" configVersion="ba77be71ae2c894d81c1853307f0aefc00000000">
+			<Metadata name="Catalog.Насаждения.Attribute.ДатаУчета" id="0b2fa9a4-be12-5041-b2da-7bd38e453fb3"/>
+			<Metadata name="Catalog.Насаждения.Attribute.ВидРастения" id="be84665a-1fdd-51ef-8b90-bd674c57a374"/>
+			<Metadata name="Catalog.Насаждения.Attribute.Участок" id="d2ce5ad6-7fa8-52c5-a242-4e2772e76481"/>
+			<Metadata name="Catalog.Насаждения.Attribute.Ориентир" id="d8c9bb89-f71d-5ba7-8a88-21c44109267f"/>
+			<Metadata name="Catalog.Насаждения.Attribute.ГодПосадки" id="e8696e50-a61e-5b19-863a-6d942b332d11"/>
+		</Metadata>
+		<Metadata name="Catalog.Насаждения.Form.ФормаКарточки" id="aba4634f-6bec-5fc2-b96f-7e4e7f3e72ae" configVersion="fada5bad9b01e9468bd42da8d51c01c400000000"/>
+		<Metadata name="Catalog.Насаждения.Form.ФормаКарточки.Form" id="aba4634f-6bec-5fc2-b96f-7e4e7f3e72ae.0" configVersion="62f77a5cab07394ba0c9519d591d575900000000"/>
+		<Metadata name="Catalog.Насаждения.Form.ФормаСписка" id="e2627cdb-d289-56f6-8912-ca99487a4589" configVersion="ea1bf22cc478e54d950eaf673bf144b400000000"/>
+		<Metadata name="Catalog.Насаждения.Form.ФормаСписка.Form" id="e2627cdb-d289-56f6-8912-ca99487a4589.0" configVersion="61d3801aa6c68847a71e3ef4989c5f8100000000"/>
+		<Metadata name="Catalog.Насаждения.ObjectModule" id="15175398-8c67-59fd-8eec-862a54077d78.0" configVersion="b6633a9d9fb54d4aad96c618cfa0ee5900000000"/>
+		<Metadata name="Catalog.Сотрудники" id="6d3cddbc-0ff5-5e60-ad1c-ffc4b8a4e73c" configVersion="bdec5b743ba4f54f93dbc7be8399196800000000">
+			<Metadata name="Catalog.Сотрудники.Attribute.Должность" id="3ed61959-bbfa-594b-87ed-1df62bff9dc8"/>
+			<Metadata name="Catalog.Сотрудники.Attribute.ИмяВхода" id="4e79dd2a-92df-5c23-8fef-633c3e3d1374"/>
+		</Metadata>
+		<Metadata name="Catalog.Сотрудники.ObjectModule" id="6d3cddbc-0ff5-5e60-ad1c-ffc4b8a4e73c.0" configVersion="df0fa94562295f48ad8d95ff225b2b1900000000"/>
+		<Metadata name="Catalog.УчасткиПарка" id="095e1cf3-d2e0-5f92-8230-2f6d2f7aae70" configVersion="e88161f61affd34298dd897c1c05630800000000">
+			<Metadata name="Catalog.УчасткиПарка.Attribute.Границы" id="ffe89aef-76ee-5221-8c00-a4b81d59d6e5"/>
+		</Metadata>
+		<Metadata name="CommonModule.Аналитика" id="84636b1e-3e15-5aaa-a908-940bfd06ab88" configVersion="090ecdbf1f1a444fb9e1c1a62a4d101a00000000"/>
+		<Metadata name="CommonModule.Аналитика.Module" id="84636b1e-3e15-5aaa-a908-940bfd06ab88.0" configVersion="b3087b5edd4f784dbe269fe9910e73ca00000000"/>
+		<Metadata name="CommonModule.Маршрут" id="bcd5aeab-b4b9-50d6-9a36-c944e8fd2bbf" configVersion="6698e29458ebd444847e1162999cd19500000000"/>
+		<Metadata name="CommonModule.Маршрут.Module" id="bcd5aeab-b4b9-50d6-9a36-c944e8fd2bbf.0" configVersion="ba96d0c68432cc4ea8a5c0498c60784d00000000"/>
+		<Metadata name="CommonModule.Парк" id="e079d8a8-51f0-5b71-a138-4105b3004e96" configVersion="17fa647dcc2bdd4d9232b47fdbf55abb00000000"/>
+		<Metadata name="CommonModule.Парк.Module" id="e079d8a8-51f0-5b71-a138-4105b3004e96.0" configVersion="1bd99db066ccf54aab2e4eb5f21c4c8d00000000"/>
+		<Metadata name="Configuration.ОзеленениеПарка" id="2efe5a44-269b-49c0-8c12-47910ac173de" configVersion="ba6e59dc9ab7bf448dc40de856820d2400000000"/>
+		<Metadata name="Configuration.ОзеленениеПарка.ManagedApplicationModule" id="4f55f147-344f-4fa5-9cfb-5d39c0231efc.6" configVersion="e1377353105a8b4eac8a0e1c8dc2ea4300000000"/>
+		<Metadata name="Configuration.ОзеленениеПарка.SessionModule" id="4f55f147-344f-4fa5-9cfb-5d39c0231efc.7" configVersion="79db9d6eec939c48bad6e31af75417b000000000"/>
+		<Metadata name="Document.Взаимодействие" id="cfaeca58-bf61-5506-b9ea-b50db86e1ec3" configVersion="535153cb9a7d884aab0c5f295b73b85c00000000">
+			<Metadata name="Document.Взаимодействие.Attribute.Обращение" id="00204bf8-5060-5e9f-8ff5-5beb1a2b7058"/>
+			<Metadata name="Document.Взаимодействие.Attribute.Заявитель" id="219ef9f2-259e-59db-bf4d-fd8b3608f9a1"/>
+			<Metadata name="Document.Взаимодействие.Attribute.ВидКонтакта" id="7057b9c0-5257-546a-8bf4-e36048728710"/>
+			<Metadata name="Document.Взаимодействие.Attribute.Содержание" id="aaeb75f1-ee78-5772-86e6-62d31acbe88c"/>
+			<Metadata name="Document.Взаимодействие.Attribute.Канал" id="dcba5f30-639e-5fd6-ba0b-f0080024ba1c"/>
+			<Metadata name="Document.Взаимодействие.Attribute.Сотрудник" id="fb5243dd-f83f-5af1-bc91-91b415f06cbc"/>
+		</Metadata>
+		<Metadata name="Document.Взаимодействие.Form.ФормаКарточки" id="cc6ea0b1-0a59-503d-95b0-031bee45514e" configVersion="0e2e2f218ddfe74a92a5ff356cbb4e1900000000"/>
+		<Metadata name="Document.Взаимодействие.Form.ФормаКарточки.Form" id="cc6ea0b1-0a59-503d-95b0-031bee45514e.0" configVersion="7bac758bd0c1e249914c4794bdcf4e4e00000000"/>
+		<Metadata name="Document.Взаимодействие.ObjectModule" id="cfaeca58-bf61-5506-b9ea-b50db86e1ec3.0" configVersion="732d8664306279448e2432ad58c76bf800000000"/>
+		<Metadata name="Document.ВыполнениеРабот" id="ad5cc36c-b515-52ba-8aca-61c09c388d4b" configVersion="bb8eaa43665eb244a78d2fa9ce5f2f6800000000">
+			<Metadata name="Document.ВыполнениеРабот.Attribute.Факт" id="10e2ebf0-cc79-5beb-aa8f-00ae0bdfb619"/>
+			<Metadata name="Document.ВыполнениеРабот.Attribute.Исполнитель" id="2545601c-72a3-5d43-aeb8-1b3a3296bb5c"/>
+			<Metadata name="Document.ВыполнениеРабот.Attribute.Растение" id="574d14cd-eb49-578f-80f0-0d39ac83892b"/>
+			<Metadata name="Document.ВыполнениеРабот.Attribute.Задание" id="85b57394-132d-57ee-9051-51fff8c5de3f"/>
+			<Metadata name="Document.ВыполнениеРабот.Attribute.Единица" id="bd552d9c-f44c-5efa-94a3-31830dd0867b"/>
+			<Metadata name="Document.ВыполнениеРабот.Attribute.ВидРаботы" id="cfcb50ea-0dbd-5284-8313-69d6ce318201"/>
+			<Metadata name="Document.ВыполнениеРабот.Attribute.Обращение" id="ff8d9e10-3ae8-5cd2-b26a-bc77a2f763ba"/>
+		</Metadata>
+		<Metadata name="Document.ВыполнениеРабот.Form.ФормаКарточки" id="2b6e9d3c-d3b6-5920-963f-679cfc999380" configVersion="e182687cf661cd4a89a683a492ab4d0c00000000"/>
+		<Metadata name="Document.ВыполнениеРабот.Form.ФормаКарточки.Form" id="2b6e9d3c-d3b6-5920-963f-679cfc999380.0" configVersion="a93fb508d713ef4b87bde94b90391d5200000000"/>
+		<Metadata name="Document.ВыполнениеРабот.ObjectModule" id="ad5cc36c-b515-52ba-8aca-61c09c388d4b.0" configVersion="aca742e5fbe47a44a00e8c7f4cfd8d4300000000"/>
+		<Metadata name="Document.ЗаданиеНаУход" id="e2134d30-e3c1-5aad-a092-6cb065dee974" configVersion="038d74c5ad1c72468f1837f42081540e00000000">
+			<Metadata name="Document.ЗаданиеНаУход.Attribute.Единица" id="291e60de-a0eb-50c6-bde4-f525a773213b"/>
+			<Metadata name="Document.ЗаданиеНаУход.Attribute.Участок" id="4558220b-2392-5ee9-b132-eb5328b12ba7"/>
+			<Metadata name="Document.ЗаданиеНаУход.Attribute.ВидРаботы" id="5f5a32af-2edf-5686-9ac2-30aaf3cb927c"/>
+			<Metadata name="Document.ЗаданиеНаУход.Attribute.Осмотр" id="7484bde2-71dc-5225-a7cc-1da5e62d7a61"/>
+			<Metadata name="Document.ЗаданиеНаУход.Attribute.Срок" id="8d045551-94b8-51ea-bcbc-31ce20aa3f2b"/>
+			<Metadata name="Document.ЗаданиеНаУход.Attribute.Исполнитель" id="a69caab5-f28c-51b1-9b27-3ab5d40bc16e"/>
+			<Metadata name="Document.ЗаданиеНаУход.Attribute.ЕстьРезультат" id="ad5ccff5-2db1-5666-8ea2-5994547c62b8"/>
+			<Metadata name="Document.ЗаданиеНаУход.Attribute.Растение" id="b5114f75-a540-500f-84e4-646771fbe515"/>
+			<Metadata name="Document.ЗаданиеНаУход.Attribute.Обращение" id="ebc5cf4b-6714-5ff6-9d7a-0d7c84e970bb"/>
+			<Metadata name="Document.ЗаданиеНаУход.Attribute.План" id="f50584a4-3674-553f-93bd-e639af3541ea"/>
+		</Metadata>
+		<Metadata name="Document.ЗаданиеНаУход.Form.ФормаКарточки" id="efbf494a-842e-557d-a375-d806086ad8b0" configVersion="6ef63887a3bc3c4daf9a52a8eaa19efe00000000"/>
+		<Metadata name="Document.ЗаданиеНаУход.Form.ФормаКарточки.Form" id="efbf494a-842e-557d-a375-d806086ad8b0.0" configVersion="886b444c9888b04183a8914d265851c500000000"/>
+		<Metadata name="Document.ЗаданиеНаУход.Form.ФормаСписка" id="98bfe709-4628-514b-91a2-a40e2a7e1bc8" configVersion="3af9999933d7124599ef5cca71a596bc00000000"/>
+		<Metadata name="Document.ЗаданиеНаУход.Form.ФормаСписка.Form" id="98bfe709-4628-514b-91a2-a40e2a7e1bc8.0" configVersion="04361f1ec5fa2c47945798c7c8faeb9500000000"/>
+		<Metadata name="Document.ЗаданиеНаУход.ObjectModule" id="e2134d30-e3c1-5aad-a092-6cb065dee974.0" configVersion="8cd277b9e7d7bb4c96fb40bc08e64d7400000000"/>
+		<Metadata name="Document.ЗаданиеНаУход.Template.ПечатнаяФорма" id="75cdef54-732b-5af4-bd26-604ea5e174bf" configVersion="d0bc1614da45f24c84138699dbd3abb200000000"/>
+		<Metadata name="Document.ЗаданиеНаУход.Template.ПечатнаяФорма.Template" id="75cdef54-732b-5af4-bd26-604ea5e174bf.0" configVersion="3db2dc186362d54d908a9a5f7cf0910c00000000"/>
+		<Metadata name="Document.Обращение" id="2177649b-0bf2-5cb1-8822-b41903f22297" configVersion="d58a813ccb80ce42b88f6a6b2bc788e300000000">
+			<Metadata name="Document.Обращение.Attribute.Специалист" id="06e5ad9c-2bf3-5d16-bdba-a8cbd35191c3"/>
+			<Metadata name="Document.Обращение.Attribute.Канал" id="083bb2d2-1a9c-5723-b7ba-74509a1e30ca"/>
+			<Metadata name="Document.Обращение.Attribute.ДатаЗакрытия" id="12dc2dc6-18a8-5d26-91ee-5d8477678429"/>
+			<Metadata name="Document.Обращение.Attribute.Описание" id="5ee4d741-9ffa-5aa5-a07d-51c8202be4c2"/>
+			<Metadata name="Document.Обращение.Attribute.Растение" id="7d73de94-853d-50e9-88a1-5eb6979910db"/>
+			<Metadata name="Document.Обращение.Attribute.СрокОтвета" id="87cfcd37-5066-5208-ad3a-606d331e6b12"/>
+			<Metadata name="Document.Обращение.Attribute.Категория" id="8a5e4851-de00-5918-91a6-a2a13764275e"/>
+			<Metadata name="Document.Обращение.Attribute.Итог" id="a242afd5-6ff8-59bd-a69c-67a04c25575f"/>
+			<Metadata name="Document.Обращение.Attribute.Заявитель" id="a967514e-5936-5138-8196-94e62ee28294"/>
+			<Metadata name="Document.Обращение.Attribute.Статус" id="b165c213-d1d5-5b8f-bd69-e731591c0bf5"/>
+			<Metadata name="Document.Обращение.Attribute.Диспетчер" id="befbfd0c-0045-57ac-be5c-d6e9b4605e4b"/>
+			<Metadata name="Document.Обращение.Attribute.Ответственный" id="c17c6cfa-2cb4-57c4-9ebf-59e8ad4b016f"/>
+			<Metadata name="Document.Обращение.Attribute.Анонимное" id="c1eb8656-899e-5e63-b083-76a9863794f0"/>
+			<Metadata name="Document.Обращение.Attribute.Причина" id="e9ecfbcf-84d0-5f29-a3ce-2cdb26eb0c9f"/>
+			<Metadata name="Document.Обращение.Attribute.Участок" id="eba50b84-5d26-55c4-aa54-88ef8be3fc77"/>
+			<Metadata name="Document.Обращение.Attribute.Приоритет" id="fe59a9cd-402c-5624-b972-810909749f7c"/>
+		</Metadata>
+		<Metadata name="Document.Обращение.Form.ФормаКарточки" id="0ed7ea26-2e79-5fc5-b187-9c69009aa518" configVersion="41bcd4f034532e40bac79d9d54cbd44200000000"/>
+		<Metadata name="Document.Обращение.Form.ФормаКарточки.Form" id="0ed7ea26-2e79-5fc5-b187-9c69009aa518.0" configVersion="73591bd836fc274dbe07174bb5ad684a00000000"/>
+		<Metadata name="Document.Обращение.Form.ФормаСписка" id="5d8ffc52-9c57-562a-bad1-66b876791821" configVersion="8d7da12feabce64d9388866c5562cd1800000000"/>
+		<Metadata name="Document.Обращение.Form.ФормаСписка.Form" id="5d8ffc52-9c57-562a-bad1-66b876791821.0" configVersion="f81435963f6616438ae8781a203d0ad700000000"/>
+		<Metadata name="Document.Обращение.ObjectModule" id="2177649b-0bf2-5cb1-8822-b41903f22297.0" configVersion="a528f737b1bef34a98176a9d7f5f5d1e00000000"/>
+		<Metadata name="Document.ОсмотрНасаждения" id="35f9b45b-7faf-5483-8953-a3cc36d8c9f7" configVersion="e38f03d12eca6b4d8b30dbf8e8f636f600000000">
+			<Metadata name="Document.ОсмотрНасаждения.Attribute.Специалист" id="26d3988b-7872-5dbf-b94b-5d7e8f92cc9d"/>
+			<Metadata name="Document.ОсмотрНасаждения.Attribute.Состояние" id="33a59eaf-4fa6-56d9-a5c7-55129aca1095"/>
+			<Metadata name="Document.ОсмотрНасаждения.Attribute.НуженУход" id="3d8bf664-a976-5717-aa2d-c6937bfd8661"/>
+			<Metadata name="Document.ОсмотрНасаждения.Attribute.Признаки" id="7825b8a8-f512-531a-a934-7559a605fabf"/>
+			<Metadata name="Document.ОсмотрНасаждения.Attribute.Обращение" id="90c1d812-81de-5649-9612-b528dc5c3bef"/>
+			<Metadata name="Document.ОсмотрНасаждения.Attribute.Решение" id="98f7d4ad-eff6-5136-a339-0f53b52a4c0e"/>
+			<Metadata name="Document.ОсмотрНасаждения.Attribute.Растение" id="f638c27a-6517-5e86-8bbf-4ebd7d52bd36"/>
+		</Metadata>
+		<Metadata name="Document.ОсмотрНасаждения.Form.ФормаКарточки" id="f6df6d4c-0267-57ee-bfcf-4d6dac6baf39" configVersion="010cacff9ad4974290b6bfc44029e5b100000000"/>
+		<Metadata name="Document.ОсмотрНасаждения.Form.ФормаКарточки.Form" id="f6df6d4c-0267-57ee-bfcf-4d6dac6baf39.0" configVersion="7cd6b89564ea9b4cac3ae9fa466ae31400000000"/>
+		<Metadata name="Document.ОсмотрНасаждения.ObjectModule" id="35f9b45b-7faf-5483-8953-a3cc36d8c9f7.0" configVersion="ef1b696008f2f0428941b66892382f3b00000000"/>
+		<Metadata name="Document.ОсмотрНасаждения.Template.ПечатнаяФорма" id="8ff58be4-3df6-5807-877e-cd8ce03ad9aa" configVersion="b29f686d4daa114f8ef4b246e24a75f600000000"/>
+		<Metadata name="Document.ОсмотрНасаждения.Template.ПечатнаяФорма.Template" id="8ff58be4-3df6-5807-877e-cd8ce03ad9aa.0" configVersion="a4b09e84128f404c8d68173a02e1f55d00000000"/>
+		<Metadata name="Enum.ВидыВзаимодействия" id="5b7bef13-f919-5017-954e-4d5423e2b937" configVersion="78743756eceb844ca6191cb640fd407f00000000">
+			<Metadata name="Enum.ВидыВзаимодействия.EnumValue.ИнформированиеОХодеРабот" id="6bdfa4c0-620a-533b-9d20-c5aa7e151330"/>
+			<Metadata name="Enum.ВидыВзаимодействия.EnumValue.ИтоговыйОтвет" id="c37915f5-f4c7-5009-9c91-f8a65be15914"/>
+			<Metadata name="Enum.ВидыВзаимодействия.EnumValue.Уточнение" id="f476be4d-2b47-53cd-88d2-462a9c5b15bc"/>
+		</Metadata>
+		<Metadata name="Enum.ВидыРабот" id="3c95e1e5-3518-5cc6-9b9d-e726bc15b384" configVersion="5c7050a270ff6947a20493d9a0c5139700000000">
+			<Metadata name="Enum.ВидыРабот.EnumValue.УдалениеУсохшегоРастения" id="1efeec5b-860e-52e4-81c6-35b041d2b486"/>
+			<Metadata name="Enum.ВидыРабот.EnumValue.СанитарнаяОбрезка" id="447811e1-f61e-51f5-ac73-7aa37fd55570"/>
+			<Metadata name="Enum.ВидыРабот.EnumValue.Полив" id="75c32ecc-a337-568c-8ed0-2605b19c1e3e"/>
+			<Metadata name="Enum.ВидыРабот.EnumValue.Подвязка" id="9cc874bb-3328-557a-84fc-73ac6c0db4fe"/>
+		</Metadata>
+		<Metadata name="Enum.ГруппыРастений" id="b3b6e1d4-0d08-5592-8ea5-7dec336fbac7" configVersion="f05e432b8691ca4b977139d5cd882ea900000000">
+			<Metadata name="Enum.ГруппыРастений.EnumValue.Дерево" id="542e333b-094d-5754-9519-87c8b1ccb21a"/>
+			<Metadata name="Enum.ГруппыРастений.EnumValue.Кустарник" id="bb8544e2-1d32-5bc2-91fb-1adef346d44f"/>
+		</Metadata>
+		<Metadata name="Enum.КаналыОбращения" id="312378d5-b322-57b1-8375-d09ef227429d" configVersion="8808d6aa3d2eb644951d6141e5ac0bcd00000000">
+			<Metadata name="Enum.КаналыОбращения.EnumValue.ЛичныйПрием" id="83d8e9ec-6db0-5179-bf73-fff2624166bd"/>
+			<Metadata name="Enum.КаналыОбращения.EnumValue.Телефон" id="8ed479f0-c7ca-5388-8109-c3c43d50b457"/>
+			<Metadata name="Enum.КаналыОбращения.EnumValue.ЭлектроннаяПочта" id="d91c0c1b-2dab-528e-8d59-725af04ed7a3"/>
+		</Metadata>
+		<Metadata name="Enum.КатегорииОбращения" id="d6779e9a-3037-5292-a0e3-01e7f34110ba" configVersion="7aa7f4b8a649b04f9c90b502b725cfa700000000">
+			<Metadata name="Enum.КатегорииОбращения.EnumValue.НедостаточныйУход" id="1a5e3238-c12c-5acc-a98e-3dd4428c225e"/>
+			<Metadata name="Enum.КатегорииОбращения.EnumValue.ПовреждениеРастения" id="3c5e603e-4d19-5e36-ae8e-6b72fb50dddd"/>
+			<Metadata name="Enum.КатегорииОбращения.EnumValue.ПредложениеПоОзеленению" id="580dac8f-2037-5679-819e-7da4d365ae5e"/>
+			<Metadata name="Enum.КатегорииОбращения.EnumValue.Прочее" id="fd0b237a-9144-5760-8f7c-193feb8ecdfe"/>
+		</Metadata>
+		<Metadata name="Enum.ПриоритетыОбращения" id="da6ad1a4-8a13-5137-9694-3c76eb967098" configVersion="6cdc15b85a11e746b9ae3dbbb16bebcf00000000">
+			<Metadata name="Enum.ПриоритетыОбращения.EnumValue.Срочный" id="50f5c0d4-053c-52d9-8199-d20649d8fbfa"/>
+			<Metadata name="Enum.ПриоритетыОбращения.EnumValue.Обычный" id="7974c640-986e-5f37-80ea-6a02718e6654"/>
+		</Metadata>
+		<Metadata name="Enum.СостоянияРастений" id="8ec8fbf7-399b-57b1-bb8d-c6dd67aa7134" configVersion="d2f995118b03ff43aab9cc6551bc11de00000000">
+			<Metadata name="Enum.СостоянияРастений.EnumValue.УсохшееРастение" id="81be9272-f652-51b6-9548-fbf86f11168d"/>
+			<Metadata name="Enum.СостоянияРастений.EnumValue.БезВидимыхПовреждений" id="dae9dc71-d2d2-5a0e-a35b-61718999dc89"/>
+			<Metadata name="Enum.СостоянияРастений.EnumValue.ЕстьВидимыеПовреждения" id="ed7d39be-bcc8-5237-82f5-bb3f7d22ef2e"/>
+		</Metadata>
+		<Metadata name="Enum.СтатусыОбращения" id="f6805e61-88f2-5d43-9e20-512d11695e2e" configVersion="e79fbf37166d8d47b3561b69c364a73800000000">
+			<Metadata name="Enum.СтатусыОбращения.EnumValue.Новое" id="1d0af205-f653-56b9-a37d-62eab9475c6f"/>
+			<Metadata name="Enum.СтатусыОбращения.EnumValue.Закрыто" id="279f36ea-7401-58dc-a419-ab2f6a133e03"/>
+			<Metadata name="Enum.СтатусыОбращения.EnumValue.НаОсмотре" id="5b9597dc-c53e-5fb0-a9b3-688a7ea70354"/>
+			<Metadata name="Enum.СтатусыОбращения.EnumValue.НаРазборе" id="85d3c8bc-6bef-5afe-8ae3-e612617d4919"/>
+			<Metadata name="Enum.СтатусыОбращения.EnumValue.НаОтвете" id="b87cd865-990f-5e5e-a40e-313ab7c08c3a"/>
+			<Metadata name="Enum.СтатусыОбращения.EnumValue.ВРаботе" id="ca433725-0eba-50dc-8419-4acc146283eb"/>
+		</Metadata>
+		<Metadata name="InformationRegister.СостоянияНасаждений" id="e0a209b9-1b9d-5db9-a8e2-7ef57976889a" configVersion="9556626ac06a344a9acbf84a1d41c23500000000">
+			<Metadata name="InformationRegister.СостоянияНасаждений.Dimension.Растение" id="52c22ca8-be04-5c99-b8d6-2a6e75b953d3"/>
+			<Metadata name="InformationRegister.СостоянияНасаждений.Resource.Состояние" id="ba2c1ed7-5c1c-553d-9eed-50f773952e3d"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="1af55d02-0a46-4bd1-a837-5a0d3cc0ce93" configVersion="234b13b3a84f574482b191423f9012dc00000000"/>
+		<Metadata name="Report.ОбращенияИСроки" id="ec19bc64-6fcb-5a92-9181-f27f3beca3b1" configVersion="36eb98a232ac4041ad1f0889292891fe00000000"/>
+		<Metadata name="Report.ОбращенияИСроки.Form.ФормаОтчета" id="5a23a0f7-98a7-5007-ba9b-e6132e549ab8" configVersion="2c49c3959160124c8adead3fc77d6f3600000000"/>
+		<Metadata name="Report.ОбращенияИСроки.Form.ФормаОтчета.Form" id="5a23a0f7-98a7-5007-ba9b-e6132e549ab8.0" configVersion="be0297def8ec38489d14e327ad05379700000000"/>
+		<Metadata name="Report.ОбращенияИСроки.Template.ОсновнаяСхемаКомпоновкиДанных" id="ca752ee6-bf75-5ee5-8a92-8ca83123e23c" configVersion="734e3a2d9b0cea4bbc6d19002ceb977b00000000"/>
+		<Metadata name="Report.ОбращенияИСроки.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="ca752ee6-bf75-5ee5-8a92-8ca83123e23c.0" configVersion="7b2a86bfa7002d419c55ee9c5dfeca7500000000"/>
+		<Metadata name="Report.ПланИФактРабот" id="54e40fc5-e7fd-5cbe-a533-4325fcf15c72" configVersion="6778b4c86f15f04c8bebcdb7c8985ec100000000"/>
+		<Metadata name="Report.ПланИФактРабот.Form.ФормаОтчета" id="57d5d05f-2e42-51db-a3c9-7b004642d9da" configVersion="3c16dde35a2df748b26843462d42beb000000000"/>
+		<Metadata name="Report.ПланИФактРабот.Form.ФормаОтчета.Form" id="57d5d05f-2e42-51db-a3c9-7b004642d9da.0" configVersion="5a4453b91a16c34f8bb0101582cd321300000000"/>
+		<Metadata name="Report.ПланИФактРабот.Template.ОсновнаяСхемаКомпоновкиДанных" id="6f4ebc9d-89c6-5b48-9d4d-e3aa483b4b1f" configVersion="e6e46bbdd7fc854889f13637dd7323a100000000"/>
+		<Metadata name="Report.ПланИФактРабот.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="6f4ebc9d-89c6-5b48-9d4d-e3aa483b4b1f.0" configVersion="266b5ad8ccaaeb4b8dd39baaaba7960200000000"/>
+		<Metadata name="Report.ПросроченныеРаботы" id="504b0117-99b0-5296-bbb8-0140a9f83695" configVersion="e83770fa48c84349a5f4c172b7908bf600000000"/>
+		<Metadata name="Report.ПросроченныеРаботы.Form.ФормаОтчета" id="0c69d6b7-5834-5873-82d9-b709e9552971" configVersion="f5112c3ac5a94d4a853d64ac1649262000000000"/>
+		<Metadata name="Report.ПросроченныеРаботы.Form.ФормаОтчета.Form" id="0c69d6b7-5834-5873-82d9-b709e9552971.0" configVersion="6a6cd3c9733396468763c9658fd24b2800000000"/>
+		<Metadata name="Report.ПросроченныеРаботы.Template.ОсновнаяСхемаКомпоновкиДанных" id="18437319-2d71-529f-b39c-ee391a3a019d" configVersion="1031a0f7ec2b3f49bdd7552fbbcd302300000000"/>
+		<Metadata name="Report.ПросроченныеРаботы.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="18437319-2d71-529f-b39c-ee391a3a019d.0" configVersion="4af5f13d7ec924438a2553df224e697200000000"/>
+		<Metadata name="Report.СостояниеНасаждений" id="61dd36da-be5b-50db-a60e-96697b844e68" configVersion="ea98f6c1ed27a049a52a99b78cdb37de00000000"/>
+		<Metadata name="Report.СостояниеНасаждений.Form.ФормаОтчета" id="8ddd2e74-322a-5cd6-8a70-326248acffee" configVersion="649ec179f7d270438d055f1cb1b1761f00000000"/>
+		<Metadata name="Report.СостояниеНасаждений.Form.ФормаОтчета.Form" id="8ddd2e74-322a-5cd6-8a70-326248acffee.0" configVersion="13fd916ffa4fce4da0e72a12f2ff7cd000000000"/>
+		<Metadata name="Report.СостояниеНасаждений.Template.ОсновнаяСхемаКомпоновкиДанных" id="fdcf232f-2673-5d5b-a1e8-03bf98745e38" configVersion="e1f9a9fcfef12e469f44c4ab1969e4f400000000"/>
+		<Metadata name="Report.СостояниеНасаждений.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="fdcf232f-2673-5d5b-a1e8-03bf98745e38.0" configVersion="591fb82726cdea42bb62bd90b966c59900000000"/>
+		<Metadata name="Role.Администратор" id="99fb6548-34e5-5ae4-8d9a-1bec93dca8f5" configVersion="ca0104d14c71f3448c3ea879d2ea326400000000"/>
+		<Metadata name="Role.Администратор.Rights" id="99fb6548-34e5-5ae4-8d9a-1bec93dca8f5.0" configVersion="724c5f016f7ee44f980cb4a1d37aba4e00000000"/>
+		<Metadata name="Role.Диспетчер" id="f61ce3bc-10f4-57c1-a52c-0f23f923b7b1" configVersion="3af9f1b8e960de47bee503f9e7d90f8300000000"/>
+		<Metadata name="Role.Диспетчер.Rights" id="f61ce3bc-10f4-57c1-a52c-0f23f923b7b1.0" configVersion="c86bccb8b9e1934e8953c9cea6f259ae00000000"/>
+		<Metadata name="Role.Исполнитель" id="a9856e18-6c2b-5b34-8153-c5429ce901f8" configVersion="768f14065ea15c4c834b86eda9eadb9c00000000"/>
+		<Metadata name="Role.Исполнитель.Rights" id="a9856e18-6c2b-5b34-8153-c5429ce901f8.0" configVersion="dd662ba37c56054b8d5414a4f7a007fe00000000"/>
+		<Metadata name="Role.Руководитель" id="e4e46b2e-5a65-592b-ad95-3f46ec3ad35c" configVersion="ff3d64e9feb6024bae17f3133c5c768e00000000"/>
+		<Metadata name="Role.Руководитель.Rights" id="e4e46b2e-5a65-592b-ad95-3f46ec3ad35c.0" configVersion="fd41f618bcc97c4bbf2da059229c280c00000000"/>
+		<Metadata name="Role.Специалист" id="59a6aba1-4940-5dc1-85f2-02f7990f83e9" configVersion="4a6ba1015fc672468a9dcfd1abb6ae7000000000"/>
+		<Metadata name="Role.Специалист.Rights" id="59a6aba1-4940-5dc1-85f2-02f7990f83e9.0" configVersion="dd19033108a63442a4191f89ce4d914f00000000"/>
+		<Metadata name="SessionParameter.ТекущийСотрудник" id="75266dfe-393f-578f-83c3-e9eb59e84a26" configVersion="74981ed58bdf674c831a592b7fcf8a8c00000000"/>
+		<Metadata name="Subsystem.Обращения" id="670dd292-764a-5781-a717-8bde4b0b4ffd" configVersion="451730fe68acb0478674f8b1b3715d8100000000"/>
+		<Metadata name="Subsystem.Озеленение" id="926a1602-bbb8-5519-8679-ab209f717cba" configVersion="67cf8f4e620d9f45ba98827e777d1d8200000000"/>
+		<Metadata name="Subsystem.Отчеты" id="087e56b9-bf28-53df-9c6c-610b9012cdeb" configVersion="dc93b7850582ce479a1c858d901f694d00000000"/>
+		<Metadata name="Task.ЗадачаПарка" id="eb7e9996-a03f-5f08-bb3a-4efbbbe2da60" configVersion="724d3e392248684cb3654c960d7ff07000000000">
+			<Metadata name="Task.ЗадачаПарка.Attribute.Задание" id="31790ab6-0da3-515a-b58e-a51adb427bd2"/>
+			<Metadata name="Task.ЗадачаПарка.Attribute.Срок" id="54dfbc1e-66f9-5b90-85b5-683bc4c73ef0"/>
+			<Metadata name="Task.ЗадачаПарка.AddressingAttribute.Исполнитель" id="a0723194-7158-535d-ba63-5bc8a9b4458a"/>
+			<Metadata name="Task.ЗадачаПарка.Attribute.Завершена" id="d949f3d8-d129-502a-9625-c830fb3dd0af"/>
+			<Metadata name="Task.ЗадачаПарка.Attribute.Этап" id="f0b8035b-65a2-54cb-9280-f769d970f5e9"/>
+			<Metadata name="Task.ЗадачаПарка.Attribute.Обращение" id="f56bb99d-0b0a-5d6f-b1a7-33a9048c47d4"/>
+		</Metadata>
+		<Metadata name="Task.ЗадачаПарка.Form.ФормаКарточки" id="df06ba19-909e-5c09-9952-6ada8099f7d8" configVersion="636ec6737df3bd48b1373ea4ef33beaa00000000"/>
+		<Metadata name="Task.ЗадачаПарка.Form.ФормаКарточки.Form" id="df06ba19-909e-5c09-9952-6ada8099f7d8.0" configVersion="f8dd1be0ee7c3c43969f888c49dd3bae00000000"/>
+		<Metadata name="Task.ЗадачаПарка.Form.ФормаСписка" id="1dff9801-ba07-5789-ad6d-408d0cca48df" configVersion="598f4ea1d0dcef4da4760659700e6b0000000000"/>
+		<Metadata name="Task.ЗадачаПарка.Form.ФормаСписка.Form" id="1dff9801-ba07-5789-ad6d-408d0cca48df.0" configVersion="eda3c6e899293c4a9af7b4dd05454f1f00000000"/>
+		<Metadata name="Task.ЗадачаПарка.ObjectModule" id="eb7e9996-a03f-5f08-bb3a-4efbbbe2da60.6" configVersion="91d7f1b292dbfe48b9510fa8ec61f75800000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

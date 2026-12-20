@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="КнопкаКОснованию" id="100">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.КОснованию</CommandName>
+				<ExtendedTooltip name="КнопкаКОснованиюРасширеннаяПодсказка" id="101"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Наименование" id="2">
+			<DataPath>Объект.Description</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="102"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="103"/>
+		</InputField>
+		<UsualGroup name="Строка1" id="51">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Строка1РасширеннаяПодсказка" id="104"/>
+			<ChildItems>
+				<InputField name="Этап" id="3">
+					<DataPath>Объект.Этап</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ЭтапКонтекстноеМеню" id="105"/>
+					<ExtendedTooltip name="ЭтапРасширеннаяПодсказка" id="106"/>
+				</InputField>
+				<InputField name="Срок" id="4">
+					<DataPath>Объект.Срок</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="СрокКонтекстноеМеню" id="107"/>
+					<ExtendedTooltip name="СрокРасширеннаяПодсказка" id="108"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Строка2" id="52">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Строка2РасширеннаяПодсказка" id="109"/>
+			<ChildItems>
+				<InputField name="Исполнитель" id="5">
+					<DataPath>Объект.Исполнитель</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ИсполнительКонтекстноеМеню" id="110"/>
+					<ExtendedTooltip name="ИсполнительРасширеннаяПодсказка" id="111"/>
+				</InputField>
+				<CheckBoxField name="Выполнена" id="6">
+					<DataPath>Объект.Executed</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ВыполненаКонтекстноеМеню" id="112"/>
+					<ExtendedTooltip name="ВыполненаРасширеннаяПодсказка" id="113"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Обращение" id="7">
+			<DataPath>Объект.Обращение</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<ContextMenu name="ОбращениеКонтекстноеМеню" id="114"/>
+			<ExtendedTooltip name="ОбращениеРасширеннаяПодсказка" id="115"/>
+		</InputField>
+		<InputField name="Задание" id="8">
+			<DataPath>Объект.Задание</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<ContextMenu name="ЗаданиеКонтекстноеМеню" id="116"/>
+			<ExtendedTooltip name="ЗаданиеРасширеннаяПодсказка" id="117"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:TaskObject.ЗадачаПарка</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="КОснованию" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть для работы</v8:content>
+				</v8:item>
+			</Title>
+			<Action>КОснованию</Action>
+		</Command>
+	</Commands>
+</Form>
